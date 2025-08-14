@@ -1,0 +1,63 @@
+h3{
+    color: mediumvioletred;
+    text-align: right;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    color:mediumvioletred;
+    text-align: center;
+    background-color: pink;
+    border-radius: 10px;
+    font-size: 100px;
+    }
+
+   .historia{
+background-color: black;
+border-radius: 10px;
+color: white;
+    }
+    .competicaos{
+background-color: black;
+border-radius: 10px;
+color: white;
+    }
+    .beneficios{
+        background-color: black;
+        border-radius: 10px;
+        color: white;
+    }
+
+    h2{
+        background-color: white;
+        border-radius: 10px;
+        color: black;
+        text-align: center;
+        display: inline-block;
+        font-size: 50px;
+    
+
+    }
+    body{ background-image: url("https://i.postimg.cc/90ZVrstM/1000071154.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    margin: 0;
+    padding: 0;
+    height: 100px;
+}
+.abertura{
+    background-color: white;
+    display: inline-block;
+    font-size: 20px;
+    text-align: left;
+    border-radius: 10px;
+    
+}
+.proximo1{
+    text-align: right;
+    color: white;
+    background-color: black;
+    display: inline-block;
+    border-radius: 10px;
+}
